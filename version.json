@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "0.3.5",
-  "apkUrl": "https://github.com/xixirouxuan/site-camera-releases/raw/main/releases/site-camera-v0.3.5.apk",
-  "sha256": "aad80e975502049752169183ffa4d5326ef888e703d2ffc4744e9212f5bb9819",
-  "releaseNotes": "1. 拍照頁全螢幕版面重整：頂部壓縮為單列小圖示（閃光／比例／定時／翻轉）並置於黑邊不擋預覽；底部快門區大幅壓縮，4:3 與 16:9 預覽最大化\n2. 0.7x／1x 改迷你變焦膠囊置於預覽底部偏上，浮水印在右下時自動避讓至左側，完全零重疊\n3. 小白板改為依內容自動寬度並嚴格上限螢幕寬 55%，右欄不留大片空白，字級與列高緊湊協調\n4. 備註快選改為左右留邊距橫向捲動小膠囊（首顆不被左切），備註輸入框壓縮為單行緊湊 30dp 膠囊，右下案名工種鈕精簡不截斷重點\n5. 點選左下縮圖改為即時掃描 MediaStore，即使快取清單為空仍可直接開啟相簿照片",
-  "publishedAt": "2026-12-26T11:42:00Z"
+  "versionCode": 7,
+  "versionName": "0.3.6",
+  "apkUrl": "https://github.com/xixirouxuan/site-camera-releases/raw/main/releases/site-camera-v0.3.6.apk",
+  "sha256": "a3937476643eaf6a9a023844cae6d36683c656a455ecb31b92be0e455bc4fe69",
+  "releaseNotes": "• 修正標註文字越打越小，改固定字級並自動換行\n• 標註文字支援再點擊選取、改字、移動、縮放與刪除\n• 標註新增橡皮擦（三段粗細，只擦筆跡並支援復原）\n• 底部三鈕對稱置中，右下改為齒輪圖示鈕（點進案名工種頁）\n• 備註快選預設改為 B2F／B1F／1F／2F／RF（不覆蓋已自訂清單）",
+  "publishedAt": "2026-12-26T13:12:00Z"
 }
