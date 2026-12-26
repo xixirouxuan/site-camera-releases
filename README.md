@@ -4,7 +4,7 @@
 
 ## 最新版本下載
 
-- **最新 APK（v0.3.2 / versionCode 3，固定簽章版）**：[下載 site-camera-v0.3.2.apk](https://github.com/xixirouxuan/site-camera-releases/raw/main/releases/site-camera-v0.3.2.apk)
+- **最新 APK（v0.3.3 / versionCode 4，固定簽章版）**：[下載 site-camera-v0.3.3.apk](https://github.com/xixirouxuan/site-camera-releases/raw/main/releases/site-camera-v0.3.3.apk)
 - **校驗檔**：[`releases/SHA256SUMS.txt`](releases/SHA256SUMS.txt)
 - **更新檢查端點**：`https://raw.githubusercontent.com/xixirouxuan/site-camera-releases/main/version.json`
 
@@ -12,12 +12,12 @@
 
 ```json
 {
-  "versionCode": 3,
-  "versionName": "0.3.2",
-  "apkUrl": "https://github.com/xixirouxuan/site-camera-releases/raw/main/releases/site-camera-v0.3.2.apk",
-  "sha256": "3f52345e943040dfe43a8b19abdb235876516955a93229ee2b5d922ffe945949",
+  "versionCode": 4,
+  "versionName": "0.3.3",
+  "apkUrl": "https://github.com/xixirouxuan/site-camera-releases/raw/main/releases/site-camera-v0.3.3.apk",
+  "sha256": "01519ebe42bdf05fb1b4a7a7aff148a36b725868ea735317dea44a84e104db05",
   "releaseNotes": "版本更新摘要",
-  "publishedAt": "2026-12-26T07:56:00Z"
+  "publishedAt": "2026-12-26T08:46:00Z"
 }
 ```
 

@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3.2",
-  "apkUrl": "https://github.com/xixirouxuan/site-camera-releases/raw/main/releases/site-camera-v0.3.2.apk",
-  "sha256": "3f52345e943040dfe43a8b19abdb235876516955a93229ee2b5d922ffe945949",
-  "releaseNotes": "1. 底層資料夾改為案名（Pictures/SiteCamera/案名/），一個案名即一本相簿\n2. 檔名改為 日期_工種_三位流水號.jpg（例 20261226_空調風管_001.jpg），同日同工種遞增不覆寫\n3. 浮水印預設樣式改為純文字、日期預設只到日（2026/12/26）；未自選過之舊用戶升級自動套用\n4. 左下縮圖即時更新最新一張，點開預設顯示最新一張並可左右滑翻看全部照片\n5. 修正補光燈三段模式：預設自動（不常亮）、手動開啟預覽即亮手電筒補光、關閉熄滅，切頁／切鏡頭／離場自動釋放",
-  "publishedAt": "2026-12-26T07:56:00Z"
+  "versionCode": 4,
+  "versionName": "0.3.3",
+  "apkUrl": "https://github.com/xixirouxuan/site-camera-releases/raw/main/releases/site-camera-v0.3.3.apk",
+  "sha256": "01519ebe42bdf05fb1b4a7a7aff148a36b725868ea735317dea44a84e104db05",
+  "releaseNotes": "1. 純文字浮水印全面拿掉「案名」「工種」「日期」「備註」標籤字，只顯示內容本身（白色工程版表格欄名保留）\n2. 日期格式下拉新增「不顯示」選項，選了浮水印不印日期行（檔名照常保留日期與流水號）\n3. 案名與工種皆可取消選取不填（再點已選項目或點「取消選取」按鈕）\n4. 未選案名時存檔進「工程相機」資料夾（Pictures/工程相機/），按快門先跳一次確認提示（同輪確認一次即可，選回案名後重置）\n5. 未選工種不跳提示，檔名為 日期_流水號.jpg（例 20261226_001.jpg），兩者皆未選也可正常拍照存檔",
+  "publishedAt": "2026-12-26T08:46:00Z"
 }
