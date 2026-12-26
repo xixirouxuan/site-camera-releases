@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "0.3.1",
-  "apkUrl": "https://github.com/xixirouxuan/site-camera-releases/raw/main/releases/site-camera-v0.3.1.apk",
-  "sha256": "1bf068015d1c193b1992d834f80ddcc481fe4179a7ff66d00ea66cd8e9be09c1",
-  "releaseNotes": "1. 修復切頁與切鏡頭預覽停格／當機問題（已通過 50 次循環滑頁＋20 次鏡頭切換壓測）\n2. 浮水印備註不再加「備註：」前綴（空白時整行消失）\n3. 每次拍照改為只存一張（已通過 30 張 12MP 連拍壓圖無 OOM 壓測）\n4. 改用固定測試簽章，後續版本可直接覆蓋安裝保留設定\n5. 新增開啟時連線檢查更新（無網路完全不阻擋、不上傳任何照片或資料）",
-  "publishedAt": "2026-12-26T07:20:00Z"
+  "versionCode": 3,
+  "versionName": "0.3.2",
+  "apkUrl": "https://github.com/xixirouxuan/site-camera-releases/raw/main/releases/site-camera-v0.3.2.apk",
+  "sha256": "3f52345e943040dfe43a8b19abdb235876516955a93229ee2b5d922ffe945949",
+  "releaseNotes": "1. 底層資料夾改為案名（Pictures/SiteCamera/案名/），一個案名即一本相簿\n2. 檔名改為 日期_工種_三位流水號.jpg（例 20261226_空調風管_001.jpg），同日同工種遞增不覆寫\n3. 浮水印預設樣式改為純文字、日期預設只到日（2026/12/26）；未自選過之舊用戶升級自動套用\n4. 左下縮圖即時更新最新一張，點開預設顯示最新一張並可左右滑翻看全部照片\n5. 修正補光燈三段模式：預設自動（不常亮）、手動開啟預覽即亮手電筒補光、關閉熄滅，切頁／切鏡頭／離場自動釋放",
+  "publishedAt": "2026-12-26T07:56:00Z"
 }
