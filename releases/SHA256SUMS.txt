@@ -1,1 +1,1 @@
-baf59f58259bfea6289463f8dfd794fad607d275dfe6f426f11444962aa700db  site-camera-v0.3.1.apk
+1bf068015d1c193b1992d834f80ddcc481fe4179a7ff66d00ea66cd8e9be09c1  site-camera-v0.3.1.apk
