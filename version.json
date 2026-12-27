@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "0.3.6",
-  "apkUrl": "https://github.com/xixirouxuan/site-camera-releases/raw/main/releases/site-camera-v0.3.6.apk",
-  "sha256": "a3937476643eaf6a9a023844cae6d36683c656a455ecb31b92be0e455bc4fe69",
-  "releaseNotes": "• 修正標註文字越打越小，改固定字級並自動換行\n• 標註文字支援再點擊選取、改字、移動、縮放與刪除\n• 標註新增橡皮擦（三段粗細，只擦筆跡並支援復原）\n• 底部三鈕對稱置中，右下改為齒輪圖示鈕（點進案名工種頁）\n• 備註快選預設改為 B2F／B1F／1F／2F／RF（不覆蓋已自訂清單）",
-  "publishedAt": "2026-12-26T13:12:00Z"
+  "versionCode": 8,
+  "versionName": "0.3.7",
+  "apkUrl": "https://github.com/xixirouxuan/site-camera-releases/raw/main/releases/site-camera-v0.3.7.apk",
+  "sha256": "3a5b1e7165ce1e85dc06a72d2695da43a9207e841b79fb29ce8d92231950bc0e",
+  "releaseNotes": "• 檢視器頁碼移至照片下方置中，頂部工具列只留功能鈕\n• 放大檢視器刪除垃圾桶圖示，工具列每顆觸控範圍統一 48dp 且圖示大小一致\n• 拉開刪除鈕與列印鈕間距並加分隔線防誤觸，刪除維持二次確認",
+  "publishedAt": "2026-12-27T14:28:00Z"
 }
